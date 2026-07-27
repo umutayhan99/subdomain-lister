@@ -1,0 +1,15 @@
+mail
+ftp
+admin
+local
+localhost
+images
+drive
+blog
+support
+news
+photos
+docs
+business
+shopping
+market
